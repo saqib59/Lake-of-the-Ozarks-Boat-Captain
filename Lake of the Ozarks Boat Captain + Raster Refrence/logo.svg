@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 232" role="img" aria-label="Lake of the Ozarks Boat Captain — Captain Ethan">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0a04b"/>
+      <stop offset=".55" stop-color="#cd774f"/>
+      <stop offset="1" stop-color="#7c8f5a"/>
+    </linearGradient>
+  </defs>
+  <!-- shield body -->
+  <path d="M100 4
+           C70 4 40 10 16 16
+           C16 70 14 120 24 156
+           C36 198 70 220 100 228
+           C130 220 164 198 176 156
+           C186 120 184 70 184 16
+           C160 10 130 4 100 4 Z"
+        fill="#52704c" stroke="#173a47" stroke-width="6"/>
+  <path d="M100 14
+           C73 14 46 19 26 24
+           C26 72 24 118 33 150
+           C44 188 72 208 100 216
+           C128 208 156 188 167 150
+           C176 118 174 72 174 24
+           C154 19 127 14 100 14 Z"
+        fill="none" stroke="#ece7dc" stroke-width="2.5"/>
+  <!-- top text arc -->
+  <path id="arc" d="M30 58 A78 66 0 0 1 170 58" fill="none"/>
+  <text font-family="Inter, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1"
+        fill="#ece7dc" text-anchor="middle">
+    <textPath href="#arc" startOffset="50%">LAKE OF THE OZARKS</textPath>
+  </text>
+  <!-- sunset scene circle -->
+  <circle cx="100" cy="98" r="34" fill="url(#sky)" stroke="#ece7dc" stroke-width="2.5"/>
+  <circle cx="100" cy="92" r="9" fill="#fbe3b0" opacity=".9"/>
+  <!-- water + boat silhouette -->
+  <clipPath id="cclip"><circle cx="100" cy="98" r="34"/></clipPath>
+  <g clip-path="url(#cclip)">
+    <rect x="66" y="106" width="68" height="26" fill="#244b5c" opacity=".55"/>
+    <path d="M80 112 h40 l-6 8 h-28 z" fill="#173a47"/>
+    <rect x="96" y="103" width="3" height="9" fill="#173a47"/>
+    <path d="M99 103 l11 8 h-11 z" fill="#173a47"/>
+  </g>
+  <!-- script word -->
+  <text x="100" y="156" font-family="Playfair Display, Georgia, serif" font-style="italic"
+        font-size="22" font-weight="700" fill="#ece7dc" text-anchor="middle">Boat Captain</text>
+  <!-- bottom banner -->
+  <path d="M40 172 h120 l-10 16 h-100 z" fill="#173a47"/>
+  <text x="100" y="184" font-family="Inter, sans-serif" font-size="10" font-weight="700"
+        letter-spacing="2" fill="#e8a93a" text-anchor="middle">CAPTAIN ETHAN</text>
+</svg>
